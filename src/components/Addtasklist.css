@@ -1,0 +1,42 @@
+.Addtext{
+
+box-shadow: var(--box-shadow);
+background-color:white;
+max-width: 500px;
+margin: 60px auto 15px;
+padding: 20px 15px;
+border-radius: 4px;
+}
+
+.Addtext form{
+display: flex;
+
+gap: 5px;
+
+}
+.Addtext form input{
+ flex-grow: 1;
+flex: 1 1 auto;
+min-width: 0;
+font-size: 18px;
+border-radius: 5px;
+border: 1px solid rgb(213, 210, 210);
+padding: 5px 5px;
+
+
+
+}
+.Addtext form button{
+padding:  5px 20px ;
+font-size: large;
+border: 1px solid rgb(190, 188, 188);
+border-radius: 4px;
+background-color:rgb(71, 188, 71);
+color: white;
+flex-shrink: 0;
+white-space:nowrap;}
+
+.Addtext form button:hover{
+ background-color: rgb(162, 237, 133);
+
+}
